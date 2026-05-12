@@ -7,7 +7,7 @@ public class Main {
 
         int sukuna_hp = 100;
         int sukuna_attack = 95;
-        int sukuna_defense = 65;
+        int sukuna_defense = 80;
 
         int damage_round1 = gojo_attack - sukuna_defense;
         sukuna_hp = sukuna_hp - damage_round1;
@@ -21,13 +21,14 @@ public class Main {
             sukuna_hp = sukuna_hp - damage_round1;
             System.out.println("Gojo has attacked Sukuna!!!");
         }
+        
+          if (sukuna_hp <= 0) {
+              System.out.println("Gojo has defeated Sukuna");
+          }
 
+          if (gojo_hp <= 0) {
+                System.out.println("Sukuna has defeated Gojo");
+            }
 
-        if (sukuna_hp >= 1) {
-            System.out.println("Sukuna was attacked by Gojo, and now has: " + sukuna_hp);
-        } else if (sukuna_hp <= 0) {
-            System.out.println("Gojo has defeated Sukuna");
         }
-
     }
-}
